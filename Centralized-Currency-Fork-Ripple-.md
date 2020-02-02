@@ -1,2 +1,0 @@
-Centralized-Currency-Fork-Ripple-
-Blockchain Help received a request from a client who was looking to fork ripple and wanted his own crypto but completed governed and centralized. We forked ripple and developed wallets and explorer with a proper centralized exchange for the client 
