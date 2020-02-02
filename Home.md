@@ -1,1 +1,1 @@
-Welcome to the Centralized-Currency-Fork-Ripple- wiki!
+Centralized-Currency-Fork-Ripple-
